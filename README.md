@@ -11,7 +11,7 @@ server, no API keys and no sign-up on the internet are needed.**
 
 | Item | Location |
 | --- | --- |
-| Ready-to-install release APK | `WarrantyWallet-v1.0.0-release.apk` (project root) |
+| Ready-to-install release APK | [GitHub Releases — v1.0.0](https://github.com/madhav25coder/sample/releases/tag/v1.0.0) (asset `WarrantyWallet-v1.0.0-release.apk`) |
 | Fresh build output | `build/app/outputs/flutter-apk/app-release.apk` |
 | Flutter source | `lib/` |
 | Tests | `test/` |
@@ -233,7 +233,6 @@ All dependencies are declared in `pubspec.yaml` and pinned by `pubspec.lock`.
 
 ```
 WarrantyWallet/
-├── WarrantyWallet-v1.0.0-release.apk   <- ready-to-install release APK
 ├── README.md                           <- this file
 ├── docs/
 │   └── TEST_PLAN.md                    <- manual test cases and QA checklist
@@ -547,8 +546,11 @@ Outputs:
 - `build/app/outputs/flutter-apk/app-release.apk` — the release APK
 - `build/app/outputs/flutter-apk/app-release.apk.sha1` — checksum file
 
-A copy of the tested APK is provided at **`WarrantyWallet-v1.0.0-release.apk`** in the
-project root.
+The tested release APK is attached to the
+[GitHub v1.0.0 Release](https://github.com/madhav25coder/sample/releases/tag/v1.0.0)
+(it is kept out of Git history because it is 83.5 MB). After downloading or building,
+the file is named `WarrantyWallet-v1.0.0-release.apk` if you copy it to the project
+root, or use `build\app\outputs\flutter-apk\app-release.apk` directly:
 
 Install it on a connected phone:
 
@@ -573,9 +575,10 @@ Release builds are signed using `android/key.properties` and the keystore it poi
 to. For security, **keystores and `key.properties` are never committed to Git** (they
 are ignored by `android/.gitignore`).
 
-The ready-made `WarrantyWallet-v1.0.0-release.apk` in this repository was signed with
-a demo keystore (`CN=WarrantyWallet Demo`) created while building it. That demo keystore
-is not in the repository. To build your own release APK, create a keystore:
+The ready-made `WarrantyWallet-v1.0.0-release.apk` attached to the GitHub Release was
+signed with a demo keystore (`CN=WarrantyWallet Demo`) created while building it. That
+demo keystore is not in the repository. To build your own release APK, create a
+keystore:
 
 > ⚠️ **Never use a demo key for Google Play.** Create your own private keystore and
 > keep a safe backup — losing it means you cannot update your own app (unless you use
